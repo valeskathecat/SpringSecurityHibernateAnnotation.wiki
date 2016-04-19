@@ -3,6 +3,7 @@ http://software.dell.com/products/toad-for-mysql/
 [Installing MySQL (Windows 7)](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 
 **Service Problem – service on local computer started and then stopped”:**
+
 right click on “My Computer”
 choose Manage
 right click on Application log
@@ -11,6 +12,7 @@ change maximum log size to bigger value
 check “Overwrite events when needed”
 
 **Password Issue:**
+
 This is a problem experienced by people who downloaded the recent version (i.e MySQL 5.7.10)
 the problem is there is a temporary password for this version
 after you typed in  bin>mysql -u root -p  ...
@@ -24,7 +26,8 @@ in the 6th line of commands, there would be a line as follows
 copy that password and paste it in the command prompt
 
 **Install as service:**
-**Go to installation path** and enter mysqld --install 
+
+_Go to installation path_ and enter mysqld --install 
 Start from services manager
 
 Remove: mysqld --remove
