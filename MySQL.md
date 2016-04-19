@@ -2,7 +2,7 @@ http://software.dell.com/products/toad-for-mysql/
 
 [Installing MySQL (Windows 7)](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 
-**Service Problem – service on local computer started and then stopped”:**
+**Service Problem – service on local computer started and then stopped:**
 
 right click on “My Computer”
 choose Manage
