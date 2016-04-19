@@ -1,11 +1,9 @@
 
+
+
+
+
 [Installing MySQL (Windows 7)](https://www.youtube.com/watch?v=O4xXzTIcnDE)
-
-1) Extract ZIP file (recommended: change folder name to MySQL)
-2) Add MySQL/bin to your system path (environment variables)
-
-COMPLETAR
-
 
 **Service Problem – service on local computer started and then stopped”:**
 right click on “My Computer”
@@ -27,3 +25,21 @@ in the 6th line of commands, there would be a line as follows
 
 [Note] A temporary password is generated for root@localhost: '(your password)' 
 copy that password and paste it in the command prompt
+
+**Change root pwd:**
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
+
+**Login:**
+mysql -u user -p
+
+**Create user:**
+create user 'user'@'localhost' identified by 'password';
+
+**Grant adm privileges:**
+grant all on dbname.* to 'user'@'localhost';
+
+**Change user pwd:**
+set password for 'user'@'localhost' = 'password';
+
+**Create db:**
+create database dbname default character set utf8 default collate utf8_general_ci;
