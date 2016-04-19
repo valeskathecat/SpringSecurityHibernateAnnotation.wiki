@@ -23,6 +23,13 @@ in the 6th line of commands, there would be a line as follows
 [Note] A temporary password is generated for root@localhost: '(your password)' 
 copy that password and paste it in the command prompt
 
+**Install as service:**
+**Go to installation path** and enter mysqld --install 
+Start from services manager
+
+Remove: mysqld --remove
+Delete: sc delete MySQL
+
 **Change root pwd:**
 ALTER USER 'root'@'localhost' IDENTIFIED BY 'MyNewPass';
 
