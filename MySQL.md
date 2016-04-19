@@ -1,6 +1,12 @@
 
 [Installing MySQL (Windows 7)](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 
+1) Extract ZIP file (recommended: change folder name to MySQL)
+2) Add MySQL/bin to your system path (environment variables)
+
+COMPLETAR
+
+
 **Service Problem – service on local computer started and then stopped”:**
 right click on “My Computer”
 choose Manage
