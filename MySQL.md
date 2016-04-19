@@ -1,7 +1,4 @@
-
-
-
-
+http://software.dell.com/products/toad-for-mysql/
 
 [Installing MySQL (Windows 7)](https://www.youtube.com/watch?v=O4xXzTIcnDE)
 
@@ -43,3 +40,6 @@ set password for 'user'@'localhost' = 'password';
 
 **Create db:**
 create database dbname default character set utf8 default collate utf8_general_ci;
+
+**Change db:**
+use dbname;
